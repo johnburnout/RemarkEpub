@@ -13,6 +13,9 @@ struct RemarkEpubApp: App {
         }
         .defaultSize(width: 980, height: 640)
         .commands {
+            CommandGroup(replacing: .appInfo) {
+                Button("À propos de RemarkEpub") { AboutPanel.show() }
+            }
             CommandGroup(after: .newItem) {
                 Button("Actualiser") { model.reload() }
                     .keyboardShortcut("r")

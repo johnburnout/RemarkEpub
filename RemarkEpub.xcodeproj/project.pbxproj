@@ -28,8 +28,8 @@
 			CODE_SIGN_STYLE = "Automatic";
 			CODE_SIGN_IDENTITY = "-";
 			DEVELOPMENT_TEAM = "";
-			MARKETING_VERSION = "1.0.0";
-			CURRENT_PROJECT_VERSION = "1";
+			MARKETING_VERSION = "1.0.1";
+			CURRENT_PROJECT_VERSION = "2";
 			PRODUCT_NAME = "$(TARGET_NAME)";
 			DEAD_CODE_STRIPPING = "YES";
 			ONLY_ACTIVE_ARCH = "YES";
@@ -45,8 +45,8 @@
 			CODE_SIGN_STYLE = "Automatic";
 			CODE_SIGN_IDENTITY = "-";
 			DEVELOPMENT_TEAM = "";
-			MARKETING_VERSION = "1.0.0";
-			CURRENT_PROJECT_VERSION = "1";
+			MARKETING_VERSION = "1.0.1";
+			CURRENT_PROJECT_VERSION = "2";
 			PRODUCT_NAME = "$(TARGET_NAME)";
 			DEAD_CODE_STRIPPING = "YES";
 			SWIFT_COMPILATION_MODE = "wholemodule";
@@ -59,6 +59,7 @@
 			PRODUCT_BUNDLE_IDENTIFIER = "fr.remarkepub.RemarkEpub";
 			INFOPLIST_KEY_CFBundleDisplayName = "RemarkEpub";
 			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+			INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Jean Roussie";
 			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 			ENABLE_APP_SANDBOX = "NO";
 		}; name = Debug; };
@@ -68,6 +69,7 @@
 			PRODUCT_BUNDLE_IDENTIFIER = "fr.remarkepub.RemarkEpub";
 			INFOPLIST_KEY_CFBundleDisplayName = "RemarkEpub";
 			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+			INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Jean Roussie";
 			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
 			ENABLE_APP_SANDBOX = "NO";
 		}; name = Release; };
