@@ -1,0 +1,86 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		A10000000000000000000013 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RemarkEpub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000014 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RemarkEpubTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000010 /* RemarkEpub */ = {isa = PBXFileSystemSynchronizedRootGroup; path = RemarkEpub; sourceTree = "<group>"; };
+		A10000000000000000000011 /* Bibliotheque */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Bibliotheque; sourceTree = "<group>"; };
+		A10000000000000000000012 /* RemarkEpubTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = RemarkEpubTests; sourceTree = "<group>"; };
+		A10000000000000000000015 = {isa = PBXGroup; children = (A10000000000000000000010, A10000000000000000000011, A10000000000000000000012, A10000000000000000000016); sourceTree = "<group>"; };
+		A10000000000000000000016 = {isa = PBXGroup; children = (A10000000000000000000013, A10000000000000000000014); name = Products; sourceTree = "<group>"; };
+		A1000000000000000000000A = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000B = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000C = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000D = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000E = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000F = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A10000000000000000000017 /* RemarkEpub */ = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000006; buildPhases = (A1000000000000000000000A, A1000000000000000000000B, A1000000000000000000000C); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A10000000000000000000010, A10000000000000000000011); name = RemarkEpub; productName = RemarkEpub; productReference = A10000000000000000000013; productType = "com.apple.product-type.application"; };
+		A10000000000000000000018 /* RemarkEpubTests */ = {isa = PBXNativeTarget; buildConfigurationList = A10000000000000000000009; buildPhases = (A1000000000000000000000D, A1000000000000000000000E, A1000000000000000000000F); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A10000000000000000000012, A10000000000000000000011); name = RemarkEpubTests; productName = RemarkEpubTests; productReference = A10000000000000000000014; productType = "com.apple.product-type.bundle.unit-test"; };
+		A10000000000000000000019 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; }; buildConfigurationList = A10000000000000000000003; developmentRegion = fr; hasScannedForEncodings = 0; knownRegions = (fr, Base); mainGroup = A10000000000000000000015; minimizedProjectReferenceProxies = 1; preferredProjectObjectVersion = 77; productRefGroup = A10000000000000000000016; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000017, A10000000000000000000018); };
+		A10000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			CLANG_ENABLE_MODULES = "YES";
+			MACOSX_DEPLOYMENT_TARGET = "14.0";
+			SDKROOT = "macosx";
+			SWIFT_VERSION = "5.0";
+			CODE_SIGN_STYLE = "Automatic";
+			CODE_SIGN_IDENTITY = "-";
+			DEVELOPMENT_TEAM = "";
+			MARKETING_VERSION = "1.0.0";
+			CURRENT_PROJECT_VERSION = "1";
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			DEAD_CODE_STRIPPING = "YES";
+			ONLY_ACTIVE_ARCH = "YES";
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			DEBUG_INFORMATION_FORMAT = "dwarf";
+			ENABLE_TESTABILITY = "YES";
+		}; name = Debug; };
+		A10000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			CLANG_ENABLE_MODULES = "YES";
+			MACOSX_DEPLOYMENT_TARGET = "14.0";
+			SDKROOT = "macosx";
+			SWIFT_VERSION = "5.0";
+			CODE_SIGN_STYLE = "Automatic";
+			CODE_SIGN_IDENTITY = "-";
+			DEVELOPMENT_TEAM = "";
+			MARKETING_VERSION = "1.0.0";
+			CURRENT_PROJECT_VERSION = "1";
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			DEAD_CODE_STRIPPING = "YES";
+			SWIFT_COMPILATION_MODE = "wholemodule";
+			DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+		}; name = Release; };
+		A10000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000001, A10000000000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A10000000000000000000004 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+			GENERATE_INFOPLIST_FILE = "YES";
+			PRODUCT_BUNDLE_IDENTIFIER = "fr.remarkepub.RemarkEpub";
+			INFOPLIST_KEY_CFBundleDisplayName = "RemarkEpub";
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+			ENABLE_APP_SANDBOX = "NO";
+		}; name = Debug; };
+		A10000000000000000000005 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+			GENERATE_INFOPLIST_FILE = "YES";
+			PRODUCT_BUNDLE_IDENTIFIER = "fr.remarkepub.RemarkEpub";
+			INFOPLIST_KEY_CFBundleDisplayName = "RemarkEpub";
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+			LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+			ENABLE_APP_SANDBOX = "NO";
+		}; name = Release; };
+		A10000000000000000000006 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000004, A10000000000000000000005); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A10000000000000000000007 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			GENERATE_INFOPLIST_FILE = "YES";
+			PRODUCT_BUNDLE_IDENTIFIER = "fr.remarkepub.RemarkEpubTests";
+		}; name = Debug; };
+		A10000000000000000000008 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			GENERATE_INFOPLIST_FILE = "YES";
+			PRODUCT_BUNDLE_IDENTIFIER = "fr.remarkepub.RemarkEpubTests";
+		}; name = Release; };
+		A10000000000000000000009 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000007, A10000000000000000000008); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = A10000000000000000000019;
+}

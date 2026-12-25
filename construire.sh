@@ -1,0 +1,27 @@
+#!/bin/bash
+# Lance les tests puis construit dist/RemarkEpub.app.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+xcode() {
+    xcodebuild -project RemarkEpub.xcodeproj -scheme RemarkEpub \
+        -destination 'platform=macOS' -derivedDataPath build -quiet "$@"
+}
+xcode test
+xcode -configuration Release build
+
+# L'accès complet au disque est lié à la signature, et une signature ad hoc change à
+# chaque construction : signer avec un certificat Apple Development s'il y en a un.
+app=build/Build/Products/Release/RemarkEpub.app
+identite=$(security find-identity -v -p codesigning | awk '/"Apple Development/ { print $2; exit }')
+if [ -n "$identite" ] && codesign --force --timestamp=none --sign "$identite" "$app"; then
+    echo "Signature : Apple Development"
+else
+    codesign --force --sign - "$app"
+    echo "Signature : ad hoc (l'accès complet au disque sera à redonner)"
+fi
+
+mkdir -p dist
+rm -rf dist/RemarkEpub.app
+ditto "$app" dist/RemarkEpub.app
+echo "Application prête : $PWD/dist/RemarkEpub.app"
