@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="RemarkEpub/Assets.xcassets/AppIcon.appiconset/icon_256%402x.png" width="160" alt="Icône de RemarkEpub">
+</p>
+
 # RemarkEpub
 
 Récupère les ePub d'une tablette reMarkable à partir des fichiers que
@@ -10,7 +14,7 @@ le titre, l'auteur et le dossier de chaque ePub, puis copie ceux que vous choisi
 
 Il faut macOS 14 ou plus récent, sur un Mac Apple Silicon ou Intel.
 
-1. Téléchargez `RemarkEpub-1.0.0.zip` depuis la
+1. Téléchargez `RemarkEpub-1.0.1.zip` depuis la
    [page des versions](https://github.com/johnburnout/RemarkEpub/releases).
 2. Décompressez-le, puis glissez RemarkEpub dans Applications.
 3. L'application n'est pas notariée par Apple : macOS bloque son premier lancement.

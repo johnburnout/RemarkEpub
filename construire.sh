@@ -11,9 +11,12 @@ xcode -destination 'platform=macOS' test
 # Application universelle : Apple Silicon et Intel.
 xcode -destination 'generic/platform=macOS' -configuration Release ONLY_ACTIVE_ARCH=NO build
 
+app=build/Build/Products/Release/RemarkEpub.app
+# Retire les symboles de débogage, qui contiennent les chemins de ce Mac.
+strip -S "$app/Contents/MacOS/RemarkEpub"
+
 # L'accès complet au disque est lié à la signature, et une signature ad hoc change à
 # chaque construction : signer avec un certificat Apple Development s'il y en a un.
-app=build/Build/Products/Release/RemarkEpub.app
 identite=$(security find-identity -v -p codesigning | awk '/"Apple Development/ { print $2; exit }')
 if [ -n "$identite" ] && codesign --force --timestamp=none --sign "$identite" "$app"; then
     echo "Signature : Apple Development"
