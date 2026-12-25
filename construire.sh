@@ -5,10 +5,11 @@ cd "$(dirname "$0")"
 
 xcode() {
     xcodebuild -project RemarkEpub.xcodeproj -scheme RemarkEpub \
-        -destination 'platform=macOS' -derivedDataPath build -quiet "$@"
+        -derivedDataPath build -quiet "$@"
 }
-xcode test
-xcode -configuration Release build
+xcode -destination 'platform=macOS' test
+# Application universelle : Apple Silicon et Intel.
+xcode -destination 'generic/platform=macOS' -configuration Release ONLY_ACTIVE_ARCH=NO build
 
 # L'accès complet au disque est lié à la signature, et une signature ad hoc change à
 # chaque construction : signer avec un certificat Apple Development s'il y en a un.

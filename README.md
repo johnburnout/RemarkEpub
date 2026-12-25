@@ -6,6 +6,19 @@ l'application reMarkable pour macOS synchronise sur le Mac.
 L'application lit les données de reMarkable sans jamais les modifier. Elle affiche
 le titre, l'auteur et le dossier de chaque ePub, puis copie ceux que vous choisissez.
 
+## Installer
+
+Il faut macOS 14 ou plus récent, sur un Mac Apple Silicon ou Intel.
+
+1. Téléchargez `RemarkEpub-1.0.0.zip` depuis la
+   [page des versions](https://github.com/johnburnout/RemarkEpub/releases).
+2. Décompressez-le, puis glissez RemarkEpub dans Applications.
+3. L'application n'est pas notariée par Apple : macOS bloque son premier lancement.
+   Essayez de l'ouvrir une fois, puis allez dans Réglages Système > Confidentialité et
+   sécurité et cliquez sur « Ouvrir quand même ».
+4. Si la bibliothèque reste bloquée, donnez à RemarkEpub l'accès complet au disque :
+   voir [Autoriser l'accès](#autoriser-laccès).
+
 ## Construire
 
 Il faut macOS 14 et Xcode 16, ou plus récents. Ouvrez `RemarkEpub.xcodeproj` et
